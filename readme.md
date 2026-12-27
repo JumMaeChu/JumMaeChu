@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=JumMaeChu&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Information%20%26%20Communication%20Engineering&descAlignY=58&descSize=17)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=JumMaeChu&fontSize=60&fontColor=ffffff)
 
 ### 👋 Welcome to my GitHub!
 
@@ -41,8 +41,10 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=JumMaeChu&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JumMaeChu&layout=compact&theme=tokyonight&hide_border=true" />
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JumMaeChu&theme=tokyonight)
+
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JumMaeChu&theme=tokyonight)
+![Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JumMaeChu&theme=tokyonight)
 
 </div>
 

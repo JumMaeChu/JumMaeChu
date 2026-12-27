@@ -19,7 +19,7 @@
 - Digital Signal Processing
 - Machine Learning
 - Embedded Systems & IoT
-
+- PCB Circuit Design
 ---
 
 ### 🛠️ Tech Stack
